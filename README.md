@@ -53,7 +53,7 @@ Syhunt tool : https://controlcaseint-my.sharepoint.com/:u:/g/personal/vipatil_co
 
 
 
-
+https://syhunt.fra1.cdn.digitaloceanspaces.com/build/syhunt-hybrid-7.2.3.0-9f6e6800cfae7749eb6c.exe
 
 
 
