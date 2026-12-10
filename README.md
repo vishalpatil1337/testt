@@ -55,9 +55,6 @@ https://linkprotect.cudasvc.com/url?a=https%3a%2f%2funiversalsompo3-my.sharepoin
 
 https://syhunt.fra1.cdn.digitaloceanspaces.com/build/syhunt-hybrid-7.2.3.0-9f6e6800cfae7749eb6c.exe
 
-https://controlcaseint-my.sharepoint.com/:u:/g/personal/vipatil_controlcase_com/IQAwd3MpM2vFQICdsJJ7d8jaAWO-pG6OqITn1wgacSsN-ic?e=Ritopj
 
-
-https://controlcaseint-my.sharepoint.com/:u:/g/personal/vipatil_controlcase_com/IQABIFbTtg0aT7ReL3VzMGnnAVJLXjV8IS13FeKgIIiZVB0?e=kdtzJL
-
+https://controlcaseint-my.sharepoint.com/:u:/g/personal/vipatil_controlcase_com/cQpzurpstA2tTYKF1eT9PYbEEgUDU6MDsPMf8FvLbL_A8oncSA
 
